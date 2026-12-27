@@ -1,0 +1,32 @@
+# Páginas de venda dos cinco sistemas. Só tomam a raiz de quem ainda não usa o sistema:
+# com o cookie "painel" (posto por /_v/abrir) ou a sessão de cada um, a rota antiga continua valendo.
+http:
+  middlewares:
+    paginas-limite:
+      rateLimit: { average: 60, burst: 120 }
+  routers:
+    https-paginas-raiz:
+      rule: "(Host(`mac.estevamsouza.com.br`) || Host(`digitar.estevamsouza.com.br`) || Host(`vps-dashboard.estevamsouza.com.br`) || Host(`dominios.estevamsouza.com.br`) || Host(`ram.estevamsouza.com.br`)) && Path(`/`) && !HeaderRegexp(`Cookie`, `(^|; ?)(painel=1|vpsd_session=|dm_sess=|tv_sessao=)`) && !HeaderRegexp(`Authorization`, `.+`)"
+      service: paginas
+      entryPoints: [https]
+      priority: 300
+      middlewares: [paginas-limite]
+      tls: { certResolver: letsencrypt }
+    https-paginas-proprias:
+      rule: "(Host(`mac.estevamsouza.com.br`) || Host(`digitar.estevamsouza.com.br`) || Host(`vps-dashboard.estevamsouza.com.br`) || Host(`dominios.estevamsouza.com.br`) || Host(`ram.estevamsouza.com.br`)) && (PathPrefix(`/_v/`) || Path(`/conhecer`))"
+      service: paginas
+      entryPoints: [https]
+      priority: 300
+      middlewares: [paginas-limite]
+      tls: { certResolver: letsencrypt }
+    https-paginas-documentos:
+      rule: "(Host(`mac.estevamsouza.com.br`) || Host(`digitar.estevamsouza.com.br`)) && (PathPrefix(`/legal`) || Path(`/robots.txt`) || Path(`/sitemap.xml`))"
+      service: paginas
+      entryPoints: [https]
+      priority: 300
+      middlewares: [paginas-limite]
+      tls: { certResolver: letsencrypt }
+  services:
+    paginas:
+      loadBalancer:
+        servers: [{ url: "http://paginas:8080" }]
