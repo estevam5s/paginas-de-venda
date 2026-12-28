@@ -1,8 +1,8 @@
 import type { CSSProperties, ReactNode } from 'react'
+import { ABRIR } from '@/lib/abrir'
 import { EMAIL, LEGAIS, type Site } from '@/lib/sites'
 
-/** '/_v/abrir' guarda o cookie 'painel' e devolve à raiz, que passa a ser o sistema. */
-export const ABRIR = '/_v/abrir'
+export { ABRIR }
 
 export function Abrir({ children, className }: { children: ReactNode; className?: string }) {
   return <a href={ABRIR} className={className} rel="nofollow">{children}</a>

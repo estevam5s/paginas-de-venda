@@ -1,6 +1,7 @@
 import '@fontsource-variable/urbanist'
 import './mac.css'
-import { Abrir, Dados, escrever, Icone, JaUsa, LinksLegais } from '@/components/pecas'
+import { Dados, escrever, Icone, JaUsa, LinksLegais } from '@/components/pecas'
+import { Entrada } from '@/components/entrada'
 import { Vitrine } from './vitrine'
 import { meta, SITES } from '@/lib/sites'
 
@@ -62,7 +63,7 @@ export default function Pagina() {
         <header className="m-topo">
           <a href="#topo" className="m-marca"><img src="/_v/img/mac.png" width="34" height="34" alt="" />Central do Mac</a>
           <nav aria-label="Seções"><a href="#telas">Telas</a><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#perguntas">Perguntas</a></nav>
-          <Abrir className="m-btn escuro">Abrir o painel</Abrir>
+          <Entrada chave="mac-control:token" className="m-btn escuro" />
         </header>
         <div className="m-heroi" id="topo">
           <h1>Seu Mac sob controle, de qualquer <span className="m-junto">lugar <span className="m-capsula" aria-hidden="true"><i><Icone n="disco" t={26} /></i><i><Icone n="cpu" t={28} /></i><i><Icone n="bateria" t={26} /></i></span></span></h1>
@@ -143,7 +144,7 @@ export default function Pagina() {
       <footer className="m-rodape">
         <span className="m-gigante" aria-hidden="true">Central</span>
         <div className="m-caixa"><img src="/_v/img/mac.png" width="56" height="56" alt="" /><p>Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a>, em Florianópolis</p>
-          <ul><LinksLegais /><li><Abrir>Abrir o painel</Abrir></li></ul></div>
+          <ul><LinksLegais /><li><Entrada chave="mac-control:token" /></li></ul></div>
       </footer>
     </div>
   )
