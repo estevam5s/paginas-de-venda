@@ -7,7 +7,7 @@ As páginas de apresentação de cinco sistemas, num projeto Next.js só, export
 | Central do Mac | https://mac.estevamsouza.com.br | cinza claro, relevo suave, vermelho |
 | Teclado Vivo | https://digitar.estevamsouza.com.br | creme, laranja, teste de 15 s que funciona |
 | VPS Dashboard | https://vps-dashboard.estevamsouza.com.br | verde escuro e amarelo |
-| Domínios | https://dominios.estevamsouza.com.br | papel, linha do ano com os vencimentos |
+| Domínios | https://dominios.estevamsouza.com.br | seis páginas (`/recursos`, `/consulta`, `/vencimento`, `/guia-dns`, `/checklist`), painéis de cor e desenhos de traço. A consulta lê o registro oficial e o DNS direto do navegador (`lib/consulta.ts`) |
 | Monitor de RAM | https://ram.estevamsouza.com.br | escuro, mapa de memória em blocos |
 
 ## Como convive com os sistemas

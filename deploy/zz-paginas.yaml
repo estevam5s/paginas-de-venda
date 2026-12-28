@@ -26,6 +26,14 @@ http:
       priority: 300
       middlewares: [paginas-limite]
       tls: { certResolver: letsencrypt }
+    # Páginas públicas de Domínios. Nenhuma coincide com as telas do painel (TELAS, em vps/dominios/server.js).
+    https-paginas-dominios:
+      rule: "Host(`dominios.estevamsouza.com.br`) && (PathRegexp(`^/(recursos|consulta|vencimento|guia-dns|checklist)/?$`) || Path(`/sitemap.xml`))"
+      service: paginas
+      entryPoints: [https]
+      priority: 300
+      middlewares: [paginas-limite]
+      tls: { certResolver: letsencrypt }
   services:
     paginas:
       loadBalancer:
