@@ -19,11 +19,13 @@ export const DOCS: Record<string, Record<string, Doc>> = {
       ['Com conta', 'Guardamos o nome de usuário, a senha transformada em código que não se desfaz e os resultados dos testes. Não pedimos documento, telefone nem endereço.'],
       ['O que é público', 'O nome de usuário, os resultados no ranking e o perfil.'],
       ['O que não fazemos', 'Não guardamos o que você digita, não vendemos dados e não mostramos anúncio.'],
+      ['Chat', 'Conversa do chat: o que você escrever, os arquivos que mandar e o e-mail, se você deixar. Serve para responder e retomar o assunto, e fica no servidor de atendimento do responsável (Chatwoot, na Contabo). Não mande senha nem documento.'],
       ['Registro de acesso', 'O servidor anota endereço de internet, horário e página, por segurança.'], comum.mudou, comum.contato] },
     cookies: { titulo: 'Cookies', blocos: [
       ['tv_sessao', 'Mantém você dentro da conta por até 60 dias. Só existe para quem entrou.'],
       ['painel', 'Lembra que você já abriu o treino, para o endereço ir direto a ele. Dura um ano e não identifica ninguém.'],
-      ['No navegador', 'Os ajustes e o histórico ficam no armazenamento do navegador, e não são enviados sem conta.'], comum.contato] },
+      ['No navegador', 'Os ajustes e o histórico ficam no armazenamento do navegador, e não são enviados sem conta.'],
+      ['Chat', 'Se você mandar mensagem, o navegador guarda o código da conversa, para você continuar de onde parou. Sem mensagem, nada é guardado pelo chat.'], comum.contato] },
     lgpd: { titulo: 'LGPD', blocos: [
       ['Base legal', 'Execução do serviço que você pediu, para a conta e o ranking; legítimo interesse, para o registro de segurança.'],
       ['Seus direitos', 'Saber o que existe sobre você, corrigir, levar uma cópia e apagar tudo. Escreva do jeito que preferir, dizendo o nome de usuário.'],

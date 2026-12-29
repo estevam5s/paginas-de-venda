@@ -1,4 +1,5 @@
 import '@fontsource-variable/playfair-display'
+import ChatSistema from '@/components/chat-sistema'
 import '@fontsource-variable/figtree'
 import '@/app/dominios/dominios.css'
 import type { Metadata } from 'next'
@@ -24,6 +25,7 @@ export function Casca({ children, aqui = '/' }: { children: ReactNode; aqui?: st
       <main id="conteudo">{children}</main>
       <section className="d-fim ciano"><h2>Qual dos seus vence primeiro?</h2><p>Se a resposta demorou, este painel é para você.</p><a href={PEDIDO} className="d-btn redondo">Escrever pedindo o meu</a><Varal /></section>
       <footer className="d-rodape d-miolo"><div><p className="d-tit">Todos os nomes numa tela só.</p><p>Instalado no seu servidor, sob pedido.<br /><a href={PEDIDO}>contato@estevamsouza.com.br</a></p></div><nav aria-label="Páginas"><h3>Páginas</h3><ul>{PAGINAS.map(([h, t]) => <li key={h}><a href={h}>{t}</a></li>)}</ul></nav><nav aria-label="Documentos"><h3>Documentos</h3><ul>{[['termos', 'Termos de uso'], ['privacidade', 'Privacidade'], ['cookies', 'Cookies'], ['lgpd', 'LGPD'], ['seguranca-informacao', 'Segurança'], ['sla', 'Disponibilidade'], ['', 'Todos']].map(([h, t]) => <li key={t}><a href={`/legal${h && `/${h}`}`}>{t}</a></li>)}</ul></nav><p className="d-pe">Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a>. Nomes e números das telas são de exemplo.</p></footer>
+      <ChatSistema canal="dominios" />
     </div>
   )
 }

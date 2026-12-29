@@ -1,4 +1,5 @@
 import '@fontsource-variable/epilogue'
+import ChatSistema from '@/components/chat-sistema'
 import '@fontsource-variable/jost'
 import './vps.css'
 import { Dados, escrever, Icone, LinksLegais } from '@/components/pecas'
@@ -94,6 +95,7 @@ export default function Pagina() {
           <form action="mailto:contato@estevamsouza.com.br" method="get" ><input type="hidden" name="subject" value="VPS Dashboard no meu servidor" /><label>Sua mensagem<textarea name="body" rows={6} required defaultValue={'Sistema (Ubuntu, Debian...): \nMemória e disco: \nO que ele roda hoje: \nO que mais me dá trabalho: '} /></label><button className="v-btn verde">Escrever o e-mail <Setas /></button><small>Abre o seu programa de e-mail com o texto pronto. Nada é guardado aqui.</small></form></section>
       </main>
       <footer className="v-rodape"><div className="v-caixa"><p><b>VPS Dashboard</b>Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a></p><ul><li><a href="/login">Entrar</a></li><LinksLegais /></ul></div></footer>
+      <ChatSistema canal="vpsdash" />
     </div>
   )
 }

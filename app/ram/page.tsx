@@ -1,4 +1,5 @@
 import '@fontsource-variable/hanken-grotesk'
+import ChatSistema from '@/components/chat-sistema'
 import './ram.css'
 import { Abrir, Dados, escrever, LinksLegais } from '@/components/pecas'
 import Abertura from '@/components/abertura-ram'
@@ -41,6 +42,7 @@ export default function Pagina() {
         <section className="r-fim"><h2>Antes de pagar por um servidor maior, veja quem está ocupando este.</h2><a href={PEDIDO} className="r-btn cheio">Quero no meu servidor</a></section>
       </main>
       <footer className="r-rodape"><p>Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a></p><ul><LinksLegais /></ul></footer>
+      <ChatSistema canal="ram" />
     </div>
   )
 }

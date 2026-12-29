@@ -1,4 +1,5 @@
 import '@fontsource-variable/bricolage-grotesque'
+import ChatSistema from '@/components/chat-sistema'
 import '@fontsource-variable/manrope'
 import './digitar.css'
 import { Abrir, Dados, Icone, JaUsa, LinksLegais } from '@/components/pecas'
@@ -97,6 +98,7 @@ export default function Pagina() {
         <section className="d-fim"><h2>Quinze segundos hoje, quinze amanhã.</h2><p>Em um mês dá para ver a curva subir.</p><Abrir className="d-btn laranja">Abrir o treino</Abrir><span className="d-marca"><Raios />Teclado Vivo</span></section>
       </main>
       <footer className="d-rodape"><p>Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a></p><ul><li><a href="/ranking">Ranking</a></li><LinksLegais /></ul></footer>
+      <ChatSistema canal="tecladovivo" />
     </div>
   )
 }

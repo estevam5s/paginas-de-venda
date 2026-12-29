@@ -13,5 +13,5 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 }
 export default async function Pagina({ params }: P) {
   const { site, doc } = await params; const s = SITES[site], d = DOCS[site][doc]
-  return <div className="doc" data-site={site}><header><a href="/conhecer">{s.nome}</a></header><main><h1>{d.titulo}</h1><p className="data">Em vigor desde 26 de dezembro de 2026.</p>{d.blocos.map(([t, x]) => <section key={t}><h2>{t}</h2><p>{x}</p></section>)}</main><footer><ul><LinksLegais /></ul></footer></div>
+  return <div className="doc" data-site={site}><header><a href="/conhecer">{s.nome}</a></header><main><h1>{d.titulo}</h1><p className="data">Em vigor desde 29 de dezembro de 2026.</p>{d.blocos.map(([t, x]) => <section key={t}><h2>{t}</h2><p>{x}</p></section>)}</main><footer><ul><LinksLegais /></ul></footer></div>
 }

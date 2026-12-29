@@ -149,7 +149,7 @@ export default function Pagina() {
         <div className="m-caixa"><img src="/_v/img/mac.png" width="56" height="56" alt="" /><p>Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a>, em Florianópolis</p>
           <ul><LinksLegais /><li><Entrada chave="mac-control:token" /></li></ul></div>
       </footer>
-      <ChatSistema />
+      <ChatSistema canal="centraldomac" />
     </div>
   )
 }
