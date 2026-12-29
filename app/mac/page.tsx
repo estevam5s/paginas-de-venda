@@ -5,6 +5,7 @@ import { Entrada } from '@/components/entrada'
 import ChatSistema from '@/components/chat-sistema'
 import { Vitrine } from './vitrine'
 import { meta, SITES } from '@/lib/sites'
+import Abertura from '@/components/abertura'
 
 const s = SITES.mac
 export const metadata = meta(s)
@@ -45,6 +46,7 @@ const PERGUNTAS = [
 export default function Pagina() {
   return (
     <div className="mac">
+      <Abertura />
       <JaUsa chaves={['mac-control:token']} /><Dados s={s} sistema="macOS" />
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
       <div className="m-palco">
