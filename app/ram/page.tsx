@@ -1,6 +1,7 @@
 import '@fontsource-variable/hanken-grotesk'
 import './ram.css'
 import { Abrir, Dados, escrever, LinksLegais } from '@/components/pecas'
+import Abertura from '@/components/abertura-ram'
 import { meta, SITES } from '@/lib/sites'
 import { Mapa } from './mapa'
 
@@ -19,6 +20,7 @@ const PERGUNTAS = [
 export default function Pagina() {
   return (
     <div className="ram">
+      <Abertura />
       <Dados s={s} sistema="Linux" /><a className="pular" href="#conteudo">Ir para o conteúdo</a>
       <header className="r-topo"><a href="#topo" className="r-marca"><img src="/_v/img/ram.svg" width="34" height="34" alt="" />Monitor de RAM</a><nav aria-label="Seções"><a href="#dia">As 24 horas</a><a href="#quem">Quem usa</a><a href="#perguntas">Perguntas</a></nav><Abrir className="r-btn">Entrar</Abrir></header>
       <main id="conteudo">

@@ -2,6 +2,7 @@ import '@fontsource-variable/epilogue'
 import '@fontsource-variable/jost'
 import './vps.css'
 import { Dados, escrever, Icone, LinksLegais } from '@/components/pecas'
+import Abertura from '@/components/abertura-vpsdash'
 import { meta, SITES } from '@/lib/sites'
 
 const s = SITES.vps
@@ -36,6 +37,7 @@ const PERGUNTAS = [
 export default function Pagina() {
   return (
     <div className="vps">
+      <Abertura />
       <Dados s={s} sistema="Linux" />
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
       <header className="v-topo"><div>

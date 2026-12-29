@@ -1,6 +1,7 @@
 import { Atalho, Abas } from '@/components/dominios/vivo'
 import { Casca, Fontes, PEDIDO, s, Seta } from '@/components/dominios/base'
 import { Calendario, Gelo, Lista, Livro, Pipas, Placas, Porta } from '@/components/dominios/riscos'
+import Abertura from '@/components/abertura-dominios'
 import { meta } from '@/lib/sites'
 
 export const metadata = { ...meta(s), openGraph: { ...meta(s).openGraph } }
@@ -21,6 +22,7 @@ const PERGUNTAS: [string, string][] = [
 export default function Pagina() {
   return (
     <Casca>
+      <Abertura />
       <section className="d-heroi ciano" id="topo"><div className="d-miolo"><div className="d-heroi-t"><h1>O nome vence num dia. <span>O site some.</span></h1><p className="d-lead">Todos os seus domínios numa tela, com a data de vencimento, para onde cada um aponta e se o site responde agora.</p><Atalho /></div><div className="d-heroi-a"><Pipas /><p className="d-caixa"><b>30 min</b>entre uma conferência e outra</p></div></div>
         <div className="d-miolo d-le"><p>Lê direto de</p><ul>{['Registro.br', 'RDAP.org', 'Traefik', 'Cloudflare', 'Certificado do site'].map((x) => <li key={x}>{x}</li>)}</ul></div></section>
 
