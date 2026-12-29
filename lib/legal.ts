@@ -40,10 +40,12 @@ export const DOCS: Record<string, Record<string, Doc>> = {
       ['O que passa', 'Nomes e tamanhos de arquivos, processos, portas, programas instalados e medidas do computador.'],
       ['Backup', 'Só existe se você ligar. As pastas escolhidas vão para o servidor configurado, e podem ser apagadas de lá.'],
       ['Código de pareamento', 'Fica no Mac e no navegador que você autorizou. O servidor não o guarda.'],
+      ['Chat', 'Conversa do chat: o que você escrever, os arquivos que mandar e o e-mail, se você deixar. Serve para responder e retomar o assunto, e fica no servidor de atendimento do responsável (Chatwoot, na Contabo). Não mande senha nem documento.'],
       ['Registro de acesso', 'O servidor anota endereço de internet, horário e página, por segurança.'], comum.mudou, comum.contato] },
     cookies: { titulo: 'Cookies', blocos: [
       ['painel', 'Lembra que você já abriu o painel neste navegador, para o endereço ir direto a ele. Dura um ano e não identifica ninguém.'],
-      ['No navegador', 'O código de pareamento e as preferências de tela ficam no armazenamento do navegador. Apague os dados do site para desfazer.'], comum.contato] },
+      ['No navegador', 'O código de pareamento e as preferências de tela ficam no armazenamento do navegador. Apague os dados do site para desfazer.'],
+      ['Chat', 'Se você mandar mensagem no chat, o navegador guarda o código da conversa, para você continuar de onde parou. Sem mensagem, nada é guardado pelo chat.'], comum.contato] },
     lgpd: { titulo: 'LGPD', blocos: [
       ['Papel de cada um', 'Os dados do Mac são do dono do Mac. O sistema só os transporta até a tela dele.'],
       ['Seus direitos', 'Saber, corrigir, copiar e apagar. O que vier por e-mail fica guardado só enquanto a conversa durar.'],
