@@ -49,6 +49,11 @@ export default function Pagina() {
       <Abertura />
       <JaUsa chaves={['mac-control:token']} /><Dados s={s} sistema="macOS" />
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
+      <header className="m-topo">
+          <a href="#topo" className="m-marca"><img src="/_v/img/mac.png" width="34" height="34" alt="" />Central do Mac</a>
+          <nav aria-label="Seções"><a href="#telas">Telas</a><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#perguntas">Perguntas</a></nav>
+          <Entrada chave="mac-control:token" className="m-btn escuro" />
+        </header>
       <div className="m-palco">
         <svg className="m-vidro" viewBox="0 0 1440 860" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
           <defs>
@@ -63,11 +68,6 @@ export default function Pagina() {
           <path d="M1000 10c170 90 290 260 330 520l14-4C1310 250 1190 80 1020-10z" fill="#e0230f" filter="url(#b2)" />
           <path d="M1312 470c40 130 30 280-20 430h200V640c-70-40-130-90-180-170z" fill="#09090b" filter="url(#b2)" />
         </svg>
-        <header className="m-topo">
-          <a href="#topo" className="m-marca"><img src="/_v/img/mac.png" width="34" height="34" alt="" />Central do Mac</a>
-          <nav aria-label="Seções"><a href="#telas">Telas</a><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#perguntas">Perguntas</a></nav>
-          <Entrada chave="mac-control:token" className="m-btn escuro" />
-        </header>
         <div className="m-heroi" id="topo">
           <h1>Seu Mac sob controle, de qualquer <span className="m-junto">lugar <span className="m-capsula" aria-hidden="true"><i><Icone n="disco" t={26} /></i><i><Icone n="cpu" t={28} /></i><i><Icone n="bateria" t={26} /></i></span></span></h1>
           <p>Processos, portas, disco, programas e backup num painel só. Abre no navegador, e o Mac não deixa nenhuma porta aberta.</p>

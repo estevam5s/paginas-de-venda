@@ -10,7 +10,10 @@
 .m-btn.claro { background: var(--papel); box-shadow: var(--relevo); }
 .m-palco { position: relative; min-height: min(860px, calc(100svh - 28px)); border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; isolation: isolate; }
 .m-vidro { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
-.m-topo { display: flex; align-items: center; gap: 30px; margin: 30px auto 0; padding: 8px 8px 8px 24px; border-radius: 99px; background: rgb(255 255 255 / .74); backdrop-filter: blur(14px); }
+/* fica fora do palco: o recorte dele (overflow hidden) impediria o menu de acompanhar a rolagem */
+.m-topo { position: sticky; top: 14px; z-index: 40; width: fit-content; height: 66px; display: flex; align-items: center; gap: 30px; margin: 30px auto -96px; padding: 8px 8px 8px 24px; border-radius: 99px; background: rgb(255 255 255 / .82); backdrop-filter: blur(16px) saturate(1.4); box-shadow: 0 1px 0 #fff inset, 0 16px 34px -18px rgb(9 9 11 / .38); }
+.mac [id] { scroll-margin-top: 104px; }
+.m-palco { padding-top: 96px; }
 .m-marca { display: flex; align-items: center; gap: 9px; font-size: 20px; font-weight: 700; white-space: nowrap; }
 .m-topo nav { display: flex; gap: 26px; }
 .m-topo nav a { font-weight: 600; padding: 6px 0; border-bottom: 2px solid transparent; }
@@ -87,7 +90,7 @@
 .m-rodape { position: relative; text-align: center; padding: 120px 10px 40px; } .m-gigante { position: absolute; inset: 0 0 auto; font-size: min(29vw, 420px); font-weight: 700; line-height: .95; letter-spacing: -.05em; color: #e1e0e1; pointer-events: none; } .m-rodape .m-caixa { position: relative; } .m-rodape img { margin: auto; } .m-rodape p { margin: 16px 0 40px; } .m-rodape p a { text-decoration: underline; } .m-rodape ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 26px; border-top: 1px solid #d3d2d4; padding-top: 24px; font-weight: 600; } .m-rodape li a:hover { text-decoration: underline; }
 
 @media (max-width: 980px) {
-  .m-topo nav { display: none; } .m-topo { width: calc(100% - 32px); justify-content: space-between; margin-top: 16px; gap: 10px; }
+  .m-topo nav { display: none; } .m-topo { width: calc(100% - 32px); justify-content: space-between; margin: 16px auto -82px; gap: 10px; }
   .m-dupla, .m-fixo, .m-passos .m-caixa, .m-noite-topo { grid-template-columns: 1fr; } .m-lado { position: static; } .m-passos li { min-height: 300px; } .m-legenda { grid-template-columns: 1fr; gap: 16px; }
 }
 @media (max-width: 700px) {
