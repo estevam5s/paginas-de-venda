@@ -5,6 +5,7 @@
 (() => {
   "use strict";
   const CORES = {
+    "digitar.estevamsouza.com.br": "#15171c #ff7a45", "bi.restpedacinhodoceu.com.br": "#012314 #bdd239", "bancada.77-216-203-35.sslip.io": "#12305a #ffd23f",
     "linkium.me": "#12130d #c4ee18", "seo.sysresearch.com.br": "#1f2537 #ff792e", "projetos.sysresearch.com.br": "#151518 #effb53", "projetos-estevam.vercel.app": "#151518 #effb53",
     "fog.sysresearch.com.br": "#0c2a3e #00b4f0", "painel-provisionamento-pmf.vercel.app": "#0c2a3e #00b4f0", "redes.sysresearch.com.br": "#0b0a08 #ffce2e", "helpdti.com.br": "#c8102e #ffffff",
     "galeria-estevam.vercel.app": "#151518 #effb53", "aft-lang.com.br": "#0a0a0a #7db0ff", "leonardodaniel.vercel.app": "#1c1c22 #00ff99", "medicamentos.ltdestacio.com.br": "#00584a #ffc82c",

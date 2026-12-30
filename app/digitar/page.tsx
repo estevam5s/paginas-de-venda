@@ -5,6 +5,7 @@ import './digitar.css'
 import { Abrir, Dados, Icone, JaUsa, LinksLegais } from '@/components/pecas'
 import { meta, SITES } from '@/lib/sites'
 import { Teste } from './teste'
+import Abertura from '@/components/abertura-digitar'
 
 const s = SITES.digitar
 export const metadata = meta(s)
@@ -33,6 +34,7 @@ function Raios() { return <svg className="d-raios" viewBox="0 0 22 24" aria-hidd
 export default function Pagina() {
   return (
     <div className="dig">
+      <Abertura />
       <JaUsa chaves={['tv-ajustes', 'tv-historico']} /><Dados s={s} />
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
       <header className="d-topo"><a href="#topo" className="d-marca"><Raios />Teclado Vivo</a>
