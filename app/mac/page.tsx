@@ -2,6 +2,7 @@ import '@fontsource-variable/urbanist'
 import './mac.css'
 import { Dados, escrever, Icone, JaUsa, LinksLegais } from '@/components/pecas'
 import { Entrada } from '@/components/entrada'
+import { Rolagem } from '@/components/rolagem'
 import ChatSistema from '@/components/chat-sistema'
 import { Vitrine } from './vitrine'
 import { meta, SITES } from '@/lib/sites'
@@ -49,6 +50,7 @@ export default function Pagina() {
       <Abertura />
       <JaUsa chaves={['mac-control:token']} /><Dados s={s} sistema="macOS" />
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
+      <Rolagem barra=".m-topo" />
       <header className="m-topo">
           <a href="#topo" className="m-marca"><img src="/_v/img/mac.png" width="34" height="34" alt="" />Central do Mac</a>
           <nav aria-label="Seções"><a href="#telas">Telas</a><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#perguntas">Perguntas</a></nav>
