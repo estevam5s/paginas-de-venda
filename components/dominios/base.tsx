@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import { Abrir, Dados, escrever } from '@/components/pecas'
 import { meta as base, SITES } from '@/lib/sites'
+import { Entrada } from '@/components/entrada'
 import { Varal } from './riscos'
 
 export const s = SITES.dominios
@@ -21,7 +22,7 @@ export function Casca({ children, aqui = '/' }: { children: ReactNode; aqui?: st
   return (
     <div className="dom">
       <Dados s={s} /><a className="pular" href="#conteudo">Ir para o conteúdo</a>
-      <header className="d-topo"><div className="d-miolo"><a href="/conhecer" className="d-marca"><img src="/_v/img/dominios.svg" width="36" height="36" alt="" />Domínios</a><nav aria-label="Principal">{PAGINAS.map(([h, t]) => <a key={h} href={h} aria-current={aqui === h ? 'page' : undefined}>{t}</a>)}</nav><Abrir className="d-btn vazio">Entrar</Abrir><a className="d-btn" href={PEDIDO}>Quero o meu</a><details className="d-menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary><div>{PAGINAS.map(([h, t]) => <a key={h} href={h}>{t}</a>)}<Abrir>Entrar</Abrir></div></details></div></header>
+      <header className="d-topo"><div className="d-miolo"><a href="/conhecer" className="d-marca"><img src="/_v/img/dominios.svg" width="36" height="36" alt="" />Domínios</a><nav aria-label="Principal">{PAGINAS.map(([h, t]) => <a key={h} href={h} aria-current={aqui === h ? 'page' : undefined}>{t}</a>)}</nav><Entrada chave="dm-entrou" className="d-btn vazio" /><a className="d-btn" href={PEDIDO}>Quero o meu</a><details className="d-menu"><summary aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary><div>{PAGINAS.map(([h, t]) => <a key={h} href={h}>{t}</a>)}<Entrada chave="dm-entrou" /></div></details></div></header>
       <main id="conteudo">{children}</main>
       <section className="d-fim ciano"><h2>Qual dos seus vence primeiro?</h2><p>Se a resposta demorou, este painel é para você.</p><a href={PEDIDO} className="d-btn redondo">Escrever pedindo o meu</a><Varal /></section>
       <footer className="d-rodape d-miolo"><div><p className="d-tit">Todos os nomes numa tela só.</p><p>Instalado no seu servidor, sob pedido.<br /><a href={PEDIDO}>contato@estevamsouza.com.br</a></p></div><nav aria-label="Páginas"><h3>Páginas</h3><ul>{PAGINAS.map(([h, t]) => <li key={h}><a href={h}>{t}</a></li>)}</ul></nav><nav aria-label="Documentos"><h3>Documentos</h3><ul>{[['termos', 'Termos de uso'], ['privacidade', 'Privacidade'], ['cookies', 'Cookies'], ['lgpd', 'LGPD'], ['seguranca-informacao', 'Segurança'], ['sla', 'Disponibilidade'], ['', 'Todos']].map(([h, t]) => <li key={t}><a href={`/legal${h && `/${h}`}`}>{t}</a></li>)}</ul></nav><p className="d-pe">Feito por <a href="https://www.estevamsouza.com.br">Estevam Souza</a>. Nomes e números das telas são de exemplo.</p></footer>
